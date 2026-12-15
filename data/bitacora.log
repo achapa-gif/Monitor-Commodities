@@ -1591,3 +1591,30 @@
 2026-12-13 22:04:08  OK    DIESEL_INT         262 datos, corte 2026-12-13
 2026-12-13 22:04:10  OK    DIESEL_MX          255 datos, corte 2026-10-31
 2026-12-13 22:04:11  Listo: 5238 registros en historico.csv, 0 errores
+2026-12-15 04:26:34  OK    USDMXN             262 datos, corte 2026-12-15
+2026-12-15 04:26:35  OK    WTI_INT            262 datos, corte 2026-12-15
+2026-12-15 04:26:35  OK    RBOB_INT           262 datos, corte 2026-12-15
+2026-12-15 04:26:35  OK    COBRE_INT          262 datos, corte 2026-12-15
+2026-12-15 04:26:35  OK    MAIZ_INT           262 datos, corte 2026-12-15
+2026-12-15 04:26:35  OK    TRIGO_INT          262 datos, corte 2026-12-15
+2026-12-15 04:26:35  OK    SOYA_INT           262 datos, corte 2026-12-15
+2026-12-15 04:26:35  OK    GANADO_INT         262 datos, corte 2026-12-14
+2026-12-15 04:26:36  OK    CERDO_INT          262 datos, corte 2026-12-14
+2026-12-15 04:26:36  OK    AZUCAR_INT         262 datos, corte 2026-12-15
+2026-12-15 04:26:36  OK    CAFE_INT           262 datos, corte 2026-12-14
+2026-12-15 04:26:46  OK    ZINC_INT           59 datos, corte 2026-11-01
+2026-12-15 04:26:46  OK    NIQUEL_INT         59 datos, corte 2026-11-01
+2026-12-15 04:26:46  OK    UREA_INT           59 datos, corte 2026-11-01
+2026-12-15 04:26:46  OK    DAP_INT            59 datos, corte 2026-11-01
+2026-12-15 04:26:46  OK    LECHE_INT          262 datos, corte 2026-12-15
+2026-12-15 04:26:47  OK    LECHE_MX           71 datos, corte 2026-11-01
+2026-12-15 04:26:47  OK    ACERO_INT          262 datos, corte 2026-12-14
+2026-12-15 04:26:47  OK    ACERO_MX_LAMINA    71 datos, corte 2026-11-01
+2026-12-15 04:26:47  OK    ACERO_MX_VARILLA   71 datos, corte 2026-11-01
+2026-12-15 04:26:47  OK    ALUMINIO_INT       262 datos, corte 2026-12-14
+2026-12-15 04:26:47  OK    ALUMINIO_MX        71 datos, corte 2026-11-01
+2026-12-15 04:26:47  OK    GAS_INT            262 datos, corte 2026-12-15
+2026-12-15 04:26:47  OK    GAS_MX             71 datos, corte 2026-11-01
+2026-12-15 04:26:48  OK    DIESEL_INT         262 datos, corte 2026-12-15
+2026-12-15 04:26:51  OK    DIESEL_MX          255 datos, corte 2026-10-31
+2026-12-15 04:26:53  Listo: 5244 registros en historico.csv, 0 errores
